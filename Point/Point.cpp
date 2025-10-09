@@ -87,7 +87,7 @@ bool Point::operator>(Point& b)
 
 bool Point::operator<(Point& b)
 {
-	if (x > b.x && y > b.y)
+	if (x < b.x && y < b.y)
 	{
 		return true;
 	}

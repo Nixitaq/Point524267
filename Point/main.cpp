@@ -29,6 +29,26 @@ int main()
 	{
 		cout << "a>b\n";
 	}
+	if (a < b)
+	{
+		cout << "a<b\n";
+	}
+	if (a >= b)
+	{
+		cout << "a>=b\n";
+	}
+	if (a <= b)
+	{
+		cout << "a<=b\n";
+	}
+	if (a != b)
+	{
+		cout << "a!=b\n";
+	}
+	if (a == b)
+	{
+		cout << "a==b\n";
+	}
 
 
 }
