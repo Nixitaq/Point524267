@@ -4,12 +4,17 @@ using namespace std;
 
 int main()
 {
-	Point::PrintCount();
+	/*Point::PrintCount();*/
 	Point a(1, 2), b(3, 4);
 
 	Point d = a + b;
+	Point d1 = a.operator+(b);
+
+
+	d1 = a + 10;
+	d1.Print();
 	// Point d = a.Sum(b);
-	d.Print();
+	/*d.Print();
 
 	Point d1 = a * b;
 	d1.Print();
@@ -18,8 +23,12 @@ int main()
 	d2.Print();
 
 	Point d3 = a / b;
-	d3.Print();
+	d3.Print();*/
 
+	if (a > b)
+	{
+		cout << "a>b\n";
+	}
 
 
 }

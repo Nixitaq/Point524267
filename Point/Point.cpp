@@ -45,28 +45,89 @@ Point Point::operator+(Point& b)
 
 }
 
-Point Point::operator*(Point& b)
+
+//
+//Point Point::operator*(Point& b)
+//{
+//	Point res;
+//	res.x = this->x * b.x;
+//	res.y = this->y * b.y;
+//	return res;
+//}
+//
+//Point Point::operator-(Point& b)
+//{
+//	Point res;
+//	res.x = this->x - b.x;
+//	res.y = this->y - b.y;
+//	return res;
+//}
+//
+//Point Point::operator/(Point& b)
+//{
+//	Point res;
+//	res.x = this->x / b.x;
+//	res.y = this->y / b.y;
+//	return res;
+//}
+
+Point Point::operator+(int a)
 {
-	Point res;
-	res.x = this->x * b.x;
-	res.y = this->y * b.y;
-	return res;
+	return Point(x+a, y+a);
 }
 
-Point Point::operator-(Point& b)
+bool Point::operator>(Point& b)
 {
-	Point res;
-	res.x = this->x - b.x;
-	res.y = this->y - b.y;
-	return res;
+	if (x > b.x && y > b.y)
+	{
+		return true;
+	}
+	return false;
 }
 
-Point Point::operator/(Point& b)
+bool Point::operator<(Point& b)
 {
-	Point res;
-	res.x = this->x / b.x;
-	res.y = this->y / b.y;
-	return res;
+	if (x > b.x && y > b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool Point::operator>=(Point& b)
+{
+	if (x >= b.x && y >= b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool Point::operator<=(Point& b)
+{
+	if (x <= b.x && y <= b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool Point::operator!=(Point& b)
+{
+	if (x != b.x && y != b.y)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool Point::operator==(Point& b)
+{
+	if (x == b.x && y == b.y)
+	{
+		return true;
+	}
+	return false;
 }
 
 int Point::count = 0;
