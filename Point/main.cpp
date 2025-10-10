@@ -7,12 +7,21 @@ int main()
 	/*Point::PrintCount();*/
 	Point a(1, 2), b(3, 4);
 
-	Point d = a + b;
+	Point c = ++a;
+	c.Print();
+	a.Print();
+
+
+	Point d = --a;
+	d.Print();
+	a.Print();
+
+	/*Point d = a + b;
 	Point d1 = a.operator+(b);
 
 
 	d1 = a + 10;
-	d1.Print();
+	d1.Print();*/
 	// Point d = a.Sum(b);
 	/*d.Print();
 
@@ -25,7 +34,7 @@ int main()
 	Point d3 = a / b;
 	d3.Print();*/
 
-	if (a > b)
+	/*if (a > b)
 	{
 		cout << "a>b\n";
 	}
@@ -48,7 +57,7 @@ int main()
 	if (a == b)
 	{
 		cout << "a==b\n";
-	}
+	}*/
 
 
 }
